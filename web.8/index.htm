@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Voice Recorder — Итоговый проект</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="recorder-card">
+        <h1>Диктофон</h1>
+        <div class="visualizer">
+            <div id="bar"></div>
+        </div>
+        
+        <div class="status" id="status">Готов к записи</div>
+        <div class="timer" id="timer">00:00</div>
+
+        <div class="controls">
+            <button id="startBtn">Запись</button>
+            <button id="stopBtn" disabled>Стоп</button>
+        </div>
+
+        <div class="playlist">
+            <h3>Ваши записи:</h3>
+            <div id="recordingsList"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

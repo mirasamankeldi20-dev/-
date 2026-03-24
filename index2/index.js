@@ -1,0 +1,21 @@
+let a = 42;
+let b = "JavaScript";
+let c = false;
+let d = null;
+let e = undefined;
+let f = { name: "Miras", age:15 };
+let g = 9007199254740991n;
+console.log(a, typeof a);
+console.log(b, typeof b);
+console.log(c, typeof c);
+console.log(d, typeof d);
+console.log(e, typeof e);
+console.log(f, typeof f);
+console.log(g, typeof g);
+
+let count = 10;
+count += 5;
+count -= 3;
+count *= 2;
+count /= 4;
+console.log(count);

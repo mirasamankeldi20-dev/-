@@ -1,0 +1,65 @@
+body{
+    background-image: url("img/background.jpg");
+    background-repeat:no-repeat;
+    background-position: center;
+    background-size: 120%
+    } 
+p{
+    color: maroon;
+}
+ h{
+    color: navajowhite;
+    text-align: center;
+ }
+.name{
+    background-color: orangered;
+    display: inline-block;
+}
+.city{
+    background-color: crimson;
+}
+.name2{
+    display: block;
+    background-color: cyan;
+    position: absolute;
+}
+.name3{
+    display: block;
+    background-color: greenyellow;
+    position: static;
+}
+.name4{
+    display: inline-block;
+    background-color: cadetblue;
+    position: relative;
+}
+.grid_con{
+    display: grid;
+    grid-template-areas:
+    "header header header"
+    "menu main right"
+    "footer footer footer";
+    grid-gap: 10px;
+}
+.header{
+    grid-area: header;
+}
+.menu{
+    grid-area: menu;
+}
+.main{
+    grid-area: main;
+}
+.right{
+    grid-area: right;
+}
+.footer{
+    grid-area: footer;
+}
+.grid_con div{
+    background-color: aqua;
+    align-items: center;
+    font-size: 20px;
+    padding: 10px;
+    text-align: center;
+}

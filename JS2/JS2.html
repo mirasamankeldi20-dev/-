@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // function sayHello(name) {
+
+        console.log(name+" hello");
+
+        // sayHello("Miras");
+
+        function math(a){
+
+return a+2;
+
+}
+
+        console.log(math (4));
+
+        function sayHello(name) {
+
+            if (name=="Miras"){
+
+                 return "Hello Miras"
+
+            }else{
+
+                 return "Hello world"
+
+            }
+        }
+        console.log(sayHello("Miras"))
+        var age = function(age){
+            console.log(age+" вам столько то лет ")
+        }
+        age(15);
+        
+        let greet = (name) => {
+            console.log("hello "+ name );
+        }
+
+        greet("miras");
+
+        function math(a,b){
+            return a*b;
+        }
+        function math2(a,b){
+            return math(a,b)+a+b;
+        }
+
+        console.log(math2(3,4));
+
+        function factorial(a){
+            if(a === 0 || a===1){
+                return 1;
+            }
+            else{
+                return a * factorial(a-1);
+            }
+        }
+        console.log(factorial(5));//5 *4*3*2*1
+        //5!=1*2*3*4*5
+    </script>
+</body>
+</html>

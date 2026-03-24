@@ -1,0 +1,25 @@
+.box.hover{
+    transform: translateX(250px) rotate(90deg);
+}
+.boxAnimation{
+   background-color: aqua;
+   padding: 50px;
+   text-align: center;
+   width: 200px;
+   font-family: 'Times New Roman', Times, serif;
+   font-size: 30px;
+   animation: animka 2s infinite;
+}
+
+@keyframes animka {
+    0%{
+        transform: translateX(0px) rotate(0dex);
+    }
+    50%{
+        transform: translateX(100px) rotate(180deg)
+    }
+    100%{
+        transform: translateX(0px) rotate(360deg);
+    }
+}
+
